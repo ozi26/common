@@ -17,3 +17,4 @@ export * from './constants/globals';
 export * from './constants/seller/product.interfaces'
 export * from './constants/buyer/cart-product.inerfaces'
 export * from './constants/buyer/cart.interfaces'
+export * from './constants/buyer/order.interfaces'
