@@ -10,7 +10,7 @@
   "scripts": {
     "clean": "rimraf ./build", 
     "build": "npm run clean && tsc",
-    "pub": "git add . && git commit -m \"Update\" && npm run build && npm publish"
+    "publish": "git add . && git commit -m \"Update\" && npm run build && npm publish"
   },
   "keywords": [],
   "author": "",
