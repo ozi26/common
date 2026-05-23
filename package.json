@@ -1,6 +1,6 @@
 {
   "name": "@mainshopapp/common",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "",
   "main": "./build/index.js",
   "types": "./build/index.d.ts",
@@ -8,9 +8,10 @@
     "build/**/*"
   ],
   "scripts": {
-    "clean": "rimraf ./build", 
+    "clean": "rimraf ./build",
     "build": "npm run clean && tsc",
-    "publish": "git add . && git commit -m \"Update\" && npm run build && npm publish"
+    "prepub": "npm version patch --no-git-tag-version",
+    "pub": "git add . && git commit -m \"Update\" && npm run build && npm publish"
   },
   "keywords": [],
   "author": "",
