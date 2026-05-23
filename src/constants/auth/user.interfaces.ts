@@ -6,7 +6,5 @@ export interface UserDoc extends Document {
     password: string;
 }
 
-export interface UserModel extends Model<UserDoc> {
-    findByEmail(email: string): Promise<UserDoc>;
-}
+export interface UserModel extends Model<UserDoc> {}
 
